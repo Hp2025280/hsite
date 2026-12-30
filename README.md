@@ -1,3 +1,11 @@
+# H Performance LLC website
+
+The live site is the static site in `site/` (English at `/`, Portuguese at `/pt`). Text lives in `site-src/build.js`; run `node site-src/build.js` to regenerate `site/index.html` and `site/pt.html`. `vercel.json` tells Vercel to serve `site/` as is.
+
+The previous Next.js version is still in `src/`. To go back to it, delete `vercel.json`.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
