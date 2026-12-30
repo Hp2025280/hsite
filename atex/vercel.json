@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/companies", "destination": "/#companies", "permanent": false },
+    { "source": "/contact", "destination": "/#contact", "permanent": false },
+    { "source": "/(ecosystem|vision)", "destination": "/", "permanent": false },
+    { "source": "/pt/companies", "destination": "/pt#companies", "permanent": false },
+    { "source": "/pt/contact", "destination": "/pt#contact", "permanent": false },
+    { "source": "/pt/(ecosystem|vision)", "destination": "/pt", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/(fonts|media|img|logos)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
+  ]
+}
